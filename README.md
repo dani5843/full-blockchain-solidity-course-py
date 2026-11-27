@@ -1,5 +1,12 @@
-_Big Update_: [New Sepolia Faucet Located Here](https://sepoliafaucet.com/).
-\Kovan, Ropsten, and Rinkeby have been deprecated. Goerli Still works but we highly recommend Sepolia as its proof of stake based.
+# Full Blockchain Solidity Course
+
+This repository contains educational materials, exercises, and code examples from the Full Blockchain Solidity Course.
+
+**Purpose:** Learning and practicing Solidity and Blockchain development.
+
+**Original course and credits:** SmartContract
+
+This repository is maintained as a personal learning resource. The original course materials belong to their respective authors.
 
 You'll need to verify via Twitter to get ETH & LINK.
 You can find [Backup Faucets here](https://docs.chain.link/docs/link-token-contracts/#goerli).
